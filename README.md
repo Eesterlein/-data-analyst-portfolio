@@ -239,12 +239,14 @@ Delivered a performant, extensible GIS application that enables interactive expl
 ---
 
 ### Gunnison County Assessor Map Platform
+> **Demo.** Built from publicly available data; not an official Gunnison County product or system.
+
 **Code:** https://github.com/Eesterlein/assessor-map  
 **Live Map:** http://165.232.147.15  
 **Live Admin Demo:** http://165.232.147.15/admin/ *(username: demo / password: gunnison-demo; resets nightly, so feel free to explore)*
 
 **Goal:**  
-Build a production-ready, full-stack GIS platform for Gunnison County assessors — enabling configurable map layers, live data uploads, and non-geometry data joins without requiring any GIS software or code changes.
+Build a full-stack GIS platform for county assessors — enabling configurable map layers, live data uploads, and non-geometry data joins without requiring any GIS software or code changes.
 
 **Description:**  
 A complete multi-app mapping ecosystem consisting of a public-facing interactive map viewer and a private admin panel, backed by PostGIS, an OGC API tile server, and a custom file ingestion pipeline. The admin panel allows non-technical users to configure maps, upload shapefiles or GeoJSON, and create "virtual layers" — a feature that joins CSV or Excel tabular data (e.g., appraisal attributes, tax records) directly to parcel geometries using a shared key like account number, with no geometry column required.
@@ -258,7 +260,7 @@ Full-stack web development • GIS systems design • Spatial database architect
 React • TypeScript • MapLibre GL JS • Node.js • Express • PostgreSQL / PostGIS • OGC API Features (tipg) • Docker Compose • nginx • Zod • Vite • TailwindCSS • GDAL / ogr2ogr • SheetJS
 
 **Results:**  
-Delivered a live, production-deployed GIS platform supporting multiple configurable maps, real-time wildfire layer integration, and a virtual layer system that allows assessors to visualize any tabular dataset spatially without needing GIS expertise or geometry data — reducing the barrier to geospatial analysis for county staff.
+Delivered a live, publicly deployed demo supporting multiple configurable maps, real-time wildfire layer integration, and a virtual layer system that lets assessors visualize any tabular dataset spatially without needing GIS expertise or geometry data.
 
 ---
 
@@ -404,8 +406,7 @@ Showed condition clustering by economic area and over $9.4B in assessed resident
 ---
 
 ### Gunnison STR Monitor
-**Code:** https://github.com/Eesterlein/gunnison-str-dashboard  
-**Live Demo:** https://eesterlein.github.io/gunnison-str-dashboard/
+**Code and data:** private. Each source is public, but a list matching owners to rentals is not something to publish. Staff use an internal edition.
 
 **Description:**  
 A self-updating dashboard of short-term rentals in unincorporated Gunnison County, built ahead of the county’s 2027 STR licensing program. Every Monday a GitHub Action searches about 300 map tiles, filters out hotels, campsites and in-town listings, matches each listing to the nearest parcel with a confidence rating, and tracks new and delisted rentals week to week.
@@ -495,6 +496,8 @@ Delivered a production-ready educational tool that improves transparency and red
 ---
 
 ### Gunnison County Permit Portal
+> **Demo.** Not in use by any jurisdiction; sample data only.
+
 **Code:** https://github.com/Eesterlein/gunnison-permit-portal  
 **Live Demo:** Currently offline to avoid hosting costs; can be spun up quickly on request
 
@@ -518,7 +521,7 @@ React, Tailwind CSS, Node.js, Express, PostgreSQL, Prisma ORM, AWS (EC2, RDS, S3
 Built for AWS — React frontend served via nginx on EC2, PostgreSQL database on RDS, file attachments stored on S3, with automated backups. Currently offline to avoid hosting costs; the database is preserved as a snapshot, so the full stack can be redeployed quickly.
 
 **Results:**  
-Delivered a production-ready public records tool covering Gunnison County, City of Gunnison, Town of Crested Butte, and Town of Mt. Crested Butte. Supports CSV bulk import, manual entry, inspection tracking, and file attachments — replacing manual phone-based permit lookups with a self-service public portal.
+Built a demo public records tool covering Gunnison County, City of Gunnison, Town of Crested Butte, and Town of Mt. Crested Butte. Supports CSV bulk import, manual entry, inspection tracking, and file attachments — replacing manual phone-based permit lookups with a self-service public portal.
 
 ---
 
