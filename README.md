@@ -36,7 +36,6 @@ I’m actively building through real-world projects, certifications, and public 
   - [Local LLM Knowledge Assistant](#local-llm-knowledge-assistant)  
   - [MLS Photo Processor](#mls-photo-processor)  
   - [Gunnison County Property Analysis Map](#gunnison-county-property-analysis-map)  
-  - [Zillow Property & Photo Scraper](#zillow-property--photo-scraper-in-development)
   - [Gunnison County Map Explorer](#gunnison-county-map-explorer)
   - [Gunnison County Assessor Map Platform](#gunnison-county-assessor-map-platform)
 
@@ -194,28 +193,8 @@ Achieved 97% parcel coverage by merging multiple data sources, enabling faster s
 
 ---
 
-### Zillow Property & Photo Scraper *(In Development)*
-**Code:** https://github.com/Eesterlein/zillow-photo-scraper-scraperapi  
-
-**Goal:**  
-Automate extraction of property metadata and images from Zillow for appraisal and market analysis.
-
-**Description:**  
-A Python-based scraping utility using ScraperAPI to retrieve listing data and images, with fuzzy address matching to auto-organize downloads into account-level folders. Currently being refactored to use Playwright + Chromium for improved stability.
-
-**Skills:**  
-Web scraping architecture • API integration • Data normalization • Asset automation
-
-**Technology:**  
-Python, Requests, Pandas, JSON, BeautifulSoup (Playwright planned)
-
-**Results:**  
-Built a batch-processing pipeline that significantly reduced manual effort for compiling subject property photo sets.
-
----
-
 ### Gunnison County Map Explorer
-**Code:** https://github.com/Eesterlein/gunnison-county-map-explorer
+**Code:** private (retired prototype, superseded by the Assessor Map Platform)
 
 **Goal:**  
 Build a modern, interactive GIS map to support internal property assessment workflows by providing fast, intuitive access to parcel, jurisdiction, and town-level spatial data.
