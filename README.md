@@ -538,6 +538,10 @@ Gunnison, CO (2013)
 
 ## Certificates
 
+**AI** *(Claude Academy by Anthropic)*
+- [AI Fluency: Framework & Foundations (2026)](certificates/Claude_Academy_AI_Fluency_2026.pdf) · [verify](https://academy.claude.com/verify/c2a7c4ca2ab975c0c5024441cbf52507)
+- [Claude 101 (2026)](certificates/Claude_Academy_Claude_101_2026.pdf) · [verify](https://academy.claude.com/verify/9afe3c07ef23cd600de0ff418abdd9d2)
+
 **Data & Technology**
 - [Google Data Analytics Professional Certificate (2024)](certificates/Google_Data_Analytics_2024.pdf)
 - [Google AI Essentials (2024)](certificates/Google_AI_Essentials_2024.pdf)
